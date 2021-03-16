@@ -1,7 +1,7 @@
 ## Gugudan
 * four
-* five
-> four, five dan
+* scanner
+> four, scanner dan
 ```
 package practice.two;
 
