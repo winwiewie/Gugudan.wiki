@@ -1,6 +1,6 @@
 ## Gugudan
 * scanner dan
-> scanner
+> scanner dan
 ```
 package practice.two;
 
