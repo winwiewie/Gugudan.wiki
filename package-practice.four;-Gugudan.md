@@ -1,6 +1,6 @@
 ## Gugudan
 * eight, nine
->> eight, nine dan
+> eight, nine dan
 ```
 package practice.four;
 
