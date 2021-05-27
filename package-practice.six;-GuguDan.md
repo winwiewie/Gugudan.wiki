@@ -1,4 +1,8 @@
-#GuguDan
+## GuguDan
+* Method Dan
+>> main
+>> calculate
+>> print
 ```
 package practice.six;
 
