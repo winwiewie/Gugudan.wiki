@@ -1,7 +1,6 @@
 ## GuguDan
 * Method Dan
-> main
-> calculate
+> main> calculate
 > print
 ```
 package practice.six;
