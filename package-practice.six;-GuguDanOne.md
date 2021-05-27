@@ -1,5 +1,5 @@
 ## GuguDanOne
-> method
+> method Dan
 * main
 * oneDan
 * calculate
