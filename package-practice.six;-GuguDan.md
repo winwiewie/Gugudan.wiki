@@ -1,5 +1,5 @@
 #GuguDan
-'''
+```
 package practice.six;
 
 public class Gugudan {
@@ -26,4 +26,4 @@ public class Gugudan {
 	}
 	
 }
-'''
+```
